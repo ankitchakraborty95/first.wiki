@@ -7,7 +7,9 @@ To bring the point cloud data :
 To start footstep planner : 
 'roslaunch tough_footstep tough_footstep.launch'
 then publish a point and orientation using 2d Nav goal
-Publish point launches to "/clicked_point" topic
+Publish point launches to "/clicked_point" topic (publish point in tough gui)
+To run any example use :rosrun tough_examples name
+
 
 
 
