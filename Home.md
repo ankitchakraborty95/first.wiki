@@ -9,6 +9,9 @@ To start footstep planner :
 then publish a point and orientation using 2d Nav goal
 Publish point launches to "/clicked_point" topic (publish point in tough gui)
 To run any example use :rosrun tough_examples name
+####################################################################################################
+In walk to goal goal is published in goal topic.
+Create a CPP file in tough examples. Update  Cmake and then do catkin_make and create an executable. After that run the executable by navigating to it: `devel/lib/tough_examples ./filename`
 
 
 
